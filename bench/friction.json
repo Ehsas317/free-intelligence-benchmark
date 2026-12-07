@@ -1,0 +1,486 @@
+[
+  {
+    "kind": "blocked feature",
+    "name": "reason",
+    "detail": "limit 10",
+    "resets": "2026-12-07T19:40:05.212070+00:00",
+    "note": "You\u2019ve hit the limit for extending thinking - to get more, try Business for free. Or wait for your limit to reset after 1:10\u202fAM.",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-07 19:40 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "deep_research",
+    "detail": "5 left",
+    "resets": "2027-01-06T18:35:41.390727+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2027-01-06 18:35 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "file_upload",
+    "detail": "3 left",
+    "resets": "2026-12-08T18:35:41.390744+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-08 18:35 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "paste_text_to_file",
+    "detail": "3 left",
+    "resets": "2026-12-08T18:35:41.390753+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-08 18:35 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "image_gen",
+    "detail": "4 left",
+    "resets": "2026-12-08T09:00:12.390762+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-08 09:00 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "0 left",
+    "resets": "2026-12-07T19:40:06.379288+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-07 19:40 UTC"
+  },
+  {
+    "kind": "model window",
+    "name": "gpt-6",
+    "detail": "default model",
+    "resets": "2026-12-07T19:40:04.395771+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-07 19:40 UTC"
+  },
+  {
+    "kind": "model window",
+    "name": "gpt-5-6-t-mini",
+    "detail": "default model",
+    "resets": "2026-12-07T19:40:05.211710+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-07 19:40 UTC"
+  },
+  {
+    "kind": "model window",
+    "name": "gpt-6-t-mini",
+    "detail": "default model",
+    "resets": "2026-12-07T19:40:05.212070+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T18:35:48.175Z",
+    "resetsReadable": "2026-12-07 19:40 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "10 left",
+    "resets": "2026-12-08T00:51:50.420378+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:52:04.842Z",
+    "resetsReadable": "2026-12-08 00:51 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "9 left",
+    "resets": "2026-12-08T00:52:03.564764+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:52:27.297Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "8 left",
+    "resets": "2026-12-08T00:52:03.567867+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:52:44.799Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "7 left",
+    "resets": "2026-12-08T00:52:03.566286+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:53:01.464Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "6 left",
+    "resets": "2026-12-08T00:52:03.565463+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:53:18.213Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "5 left",
+    "resets": "2026-12-08T00:52:03.565368+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:53:35.464Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "4 left",
+    "resets": "2026-12-08T00:52:03.567193+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:53:53.532Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "3 left",
+    "resets": "2026-12-08T00:52:03.565073+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:54:18.724Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "quota remaining",
+    "name": "reason",
+    "detail": "2 left",
+    "resets": "2026-12-08T00:52:03.580557+00:00",
+    "platform": "chatgpt",
+    "observedAt": "2026-12-07T19:54:36.066Z",
+    "resetsReadable": "2026-12-08 00:52 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.1 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:18.387Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.03 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:18.387Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "10% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:18.387Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.14 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:33.389Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "15% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:33.389Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.16 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:46.329Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "16% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:46.329Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.19 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:59.276Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "19% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:48:59.276Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.22 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:14.255Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "22% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:14.255Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.26 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:31.365Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "26% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:31.365Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.51 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:52.727Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.04 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:52.727Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "51% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:49:52.727Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.55 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:50:09.891Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "56% used, normal",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:50:09.891Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.82 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:51:18.926Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "82% used, warning",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:51:18.926Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.85 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:51:31.910Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.05 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:51:31.910Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "85% used, warning",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T18:51:31.910Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "quota wall",
+    "name": "batchexecute",
+    "detail": "You've used all of your requests for this feature. Your quota will reset soon.\\",
+    "platform": "gemini",
+    "observedAt": "2026-12-07T19:33:24.429Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "9",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:39:51.151Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "mode quota",
+    "name": "agentic_research",
+    "detail": "None left",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:39:51.151Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "mode quota",
+    "name": "labs",
+    "detail": "None left",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:39:51.151Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "mode quota",
+    "name": "pro_search",
+    "detail": "None left",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:39:51.151Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "mode quota",
+    "name": "research",
+    "detail": "None left",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:39:51.151Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "8",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:40:05.300Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "7",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:40:18.037Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "6",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:40:32.719Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "5",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:40:48.898Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "4",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:41:03.114Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "3",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:41:21.519Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "2",
+    "platform": "perplexity",
+    "observedAt": "2026-12-07T19:41:37.645Z",
+    "resetsReadable": "-"
+  }
+]

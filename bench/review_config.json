@@ -1,0 +1,6 @@
+{
+  "platform": "chatgpt",
+  "promptFile": "/Users/apple/ai-plans-rnd/bench/review_prompt_v11.txt",
+  "outFile": "/Users/apple/ai-plans-rnd/bench/reviews/chatgpt_v11.txt",
+  "waitMs": 600000
+}

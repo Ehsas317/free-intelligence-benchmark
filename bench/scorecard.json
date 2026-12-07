@@ -1,0 +1,410 @@
+[
+  {
+    "platform": "chatgpt",
+    "attempts": 40,
+    "tasks": 10,
+    "completion": 0.775,
+    "repairBurden": 0.125,
+    "defectRate": 0.1,
+    "accuracy": 0.9894,
+    "reliability": 0.775,
+    "interrupted": 0,
+    "medianSeconds": 9.96,
+    "totalMinutes": 11.48,
+    "perTask": {
+      "arithmetic": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 7.72,
+        "notes": []
+      },
+      "brief": {
+        "runs": 4,
+        "passed": 1,
+        "content": 0.9062,
+        "format": 0.9375,
+        "medianSeconds": 18.03,
+        "notes": [
+          "contains shipments",
+          "contains shipments",
+          "120-140 words 154 words",
+          "contains shipments"
+        ]
+      },
+      "debug": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 7.99,
+        "notes": [
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15"
+        ]
+      },
+      "docqa": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 10.88,
+        "notes": []
+      },
+      "extract": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.27,
+        "notes": []
+      },
+      "json": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 14.0,
+        "notes": []
+      },
+      "research": {
+        "runs": 4,
+        "passed": 4,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.83,
+        "notes": []
+      },
+      "retention": {
+        "runs": 4,
+        "passed": 3,
+        "content": 1.0,
+        "format": 0.75,
+        "medianSeconds": 77.33,
+        "notes": []
+      },
+      "schedule": {
+        "runs": 4,
+        "passed": 3,
+        "content": 0.9875,
+        "format": 1.0,
+        "medianSeconds": 10.13,
+        "notes": [
+          "D unavailable in S2 (T3)"
+        ]
+      },
+      "summary": {
+        "runs": 4,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 8.4,
+        "notes": [
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered"
+        ]
+      }
+    }
+  },
+  {
+    "platform": "claude",
+    "attempts": 10,
+    "tasks": 10,
+    "completion": 1.0,
+    "repairBurden": 0.0,
+    "defectRate": 0.0,
+    "accuracy": 1.0,
+    "reliability": 1.0,
+    "interrupted": 0,
+    "medianSeconds": 8.81,
+    "totalMinutes": 2.25,
+    "perTask": {
+      "arithmetic": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.7,
+        "notes": []
+      },
+      "brief": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 10.91,
+        "notes": []
+      },
+      "debug": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.71,
+        "notes": [
+          "hidden tests passed 15/15"
+        ]
+      },
+      "docqa": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.69,
+        "notes": []
+      },
+      "extract": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.85,
+        "notes": []
+      },
+      "json": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.77,
+        "notes": []
+      },
+      "research": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 14.87,
+        "notes": []
+      },
+      "retention": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 52.0,
+        "notes": []
+      },
+      "schedule": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.73,
+        "notes": []
+      },
+      "summary": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 10.88,
+        "notes": []
+      }
+    }
+  },
+  {
+    "platform": "gemini",
+    "attempts": 20,
+    "tasks": 10,
+    "completion": 0.6,
+    "repairBurden": 0.4,
+    "defectRate": 0.0,
+    "accuracy": 1.0,
+    "reliability": 0.6,
+    "interrupted": 0,
+    "medianSeconds": 17.32,
+    "totalMinutes": 7.95,
+    "perTask": {
+      "arithmetic": {
+        "runs": 2,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 11.91,
+        "notes": [
+          "expected 10 numbered lines, got 38",
+          "expected 10 numbered lines, got 37"
+        ]
+      },
+      "brief": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 24.89,
+        "notes": []
+      },
+      "debug": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 23.73,
+        "notes": [
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15"
+        ]
+      },
+      "docqa": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 15.24,
+        "notes": []
+      },
+      "extract": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 14.87,
+        "notes": []
+      },
+      "json": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 15.28,
+        "notes": []
+      },
+      "research": {
+        "runs": 2,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 19.97,
+        "notes": [
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0"
+        ]
+      },
+      "retention": {
+        "runs": 2,
+        "passed": 2,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 72.59,
+        "notes": []
+      },
+      "schedule": {
+        "runs": 2,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 14.97,
+        "notes": [
+          "expected 4 'TASK: SLOT' lines, got 46",
+          "expected 4 'TASK: SLOT' lines, got 53"
+        ]
+      },
+      "summary": {
+        "runs": 2,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 24.97,
+        "notes": [
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered"
+        ]
+      }
+    }
+  },
+  {
+    "platform": "perplexity",
+    "attempts": 8,
+    "tasks": 8,
+    "completion": 0.75,
+    "repairBurden": 0.125,
+    "defectRate": 0.125,
+    "accuracy": 0.9917,
+    "reliability": 0.75,
+    "interrupted": 0,
+    "medianSeconds": 7.05,
+    "totalMinutes": 1.02,
+    "perTask": {
+      "arithmetic": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 5.24,
+        "notes": []
+      },
+      "brief": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.77,
+        "notes": []
+      },
+      "debug": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 8.71,
+        "notes": [
+          "hidden tests passed 15/15"
+        ]
+      },
+      "extract": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.71,
+        "notes": []
+      },
+      "json": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.73,
+        "notes": []
+      },
+      "research": {
+        "runs": 1,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 10.72,
+        "notes": [
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0"
+        ]
+      },
+      "schedule": {
+        "runs": 1,
+        "passed": 1,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 7.17,
+        "notes": []
+      },
+      "summary": {
+        "runs": 1,
+        "passed": 0,
+        "content": 0.9333,
+        "format": 0.0,
+        "medianSeconds": 6.94,
+        "notes": [
+          "missing facts: closed-loop recirculation",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "platform": "claude",
+  "runs": [2, 3],
+  "tasks": [
+    "extract",
+    "json",
+    "arithmetic",
+    "schedule",
+    "debug",
+    "summary",
+    "research",
+    "brief",
+    "retention",
+    "docqa"
+  ],
+  "out": "/Users/apple/ai-plans-rnd/bench/raw/claude.jsonl"
+}
