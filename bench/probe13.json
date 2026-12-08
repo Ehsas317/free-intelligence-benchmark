@@ -1,0 +1,175 @@
+{
+  "modelResponses": [
+    {
+      "tag": "DIV",
+      "id": "model-response-message-contentr_0b8d8f3a1b821181",
+      "cls": "markdown markdown-main-panel md-content enable-luminous-fast-follows e",
+      "vis": true,
+      "w": 864,
+      "h": 24,
+      "len": 10,
+      "head": "PROBE13_OK"
+    }
+  ],
+  "markdownDivs": [],
+  "messageContents": [
+    {
+      "tag": "MESSAGE-CONTENT",
+      "id": "message-content-id-r_0b8d8f3a1b821181",
+      "cls": "ng-star-inserted",
+      "vis": true,
+      "w": 864,
+      "h": 24,
+      "len": 10,
+      "head": "PROBE13_OK"
+    }
+  ],
+  "allMarkdown": [
+    {
+      "tag": "DIV",
+      "id": "model-response-message-contentr_0b8d8f3a1b821181",
+      "cls": "markdown markdown-main-panel md-content enable-luminous-fast-follows e",
+      "vis": true,
+      "w": 864,
+      "h": 24,
+      "len": 10,
+      "head": "PROBE13_OK"
+    }
+  ],
+  "userMessages": [
+    {
+      "tag": "USER-QUERY",
+      "id": null,
+      "cls": "ng-star-inserted",
+      "vis": true,
+      "w": 708,
+      "h": 112,
+      "len": 105,
+      "head": "You said Reply with exactly PROBE13_OK and nothing else.\n\nRe"
+    }
+  ],
+  "bodyLen": 213,
+  "bodyTail": "HydrogenHigh\nConversation with Gemini\nYou said Reply with exactly PROBE13_OK and nothing else.\n\nReply with exactly PROBE13_OK and nothing else.\n\nGemini said\n\nPROBE13_OK\n\nNew\n\n\n\n\nGemini is AI and can make mistakes.",
+  "hits": [
+    {
+      "tag": "BODY",
+      "id": null,
+      "cls": "ssr-nav-open enable-lm-loading-animation lr26 enable-lm-fast-follows c",
+      "vis": true,
+      "w": 888,
+      "h": 910,
+      "len": 213,
+      "head": "HydrogenHigh\nConversation with Gemini\nYou said Reply with ex"
+    },
+    {
+      "tag": "CHAT-APP-ORCHESTRATOR",
+      "id": "app-root",
+      "cls": "",
+      "vis": true,
+      "w": 888,
+      "h": 910,
+      "len": 213,
+      "head": "HydrogenHigh\nConversation with Gemini\nYou said Reply with ex"
+    },
+    {
+      "tag": "CHAT-APP",
+      "id": null,
+      "cls": "mobile enable-lr26-markdown-styling lr26 ng-tns-c3883958838-0",
+      "vis": true,
+      "w": 888,
+      "h": 910,
+      "len": 213,
+      "head": "HydrogenHigh\nConversation with Gemini\nYou said Reply with ex"
+    },
+    {
+      "tag": "MAIN",
+      "id": null,
+      "cls": "chat-app",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 213,
+      "head": "HydrogenHigh\nConversation with Gemini\nYou said Reply with ex"
+    },
+    {
+      "tag": "SIDE-NAVIGATION-V2",
+      "id": null,
+      "cls": "content enable-mweb-nav-improvements lr26",
+      "vis": false,
+      "w": 0,
+      "h": 0,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "BARD-SIDENAV-CONTAINER",
+      "id": null,
+      "cls": "",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "BARD-SIDENAV-CONTENT",
+      "id": null,
+      "cls": "",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "content-wrapper",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "DIV",
+      "id": "xap-skip-link-target",
+      "cls": "main-content ng-trigger ng-trigger-routeChangeAnimation",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "content-container",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "CHAT-WINDOW",
+      "id": null,
+      "cls": "full-width-input lm-canvas-styling ng-tns-c1309478975-1",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "xap-uploader-dropzone chat-container ng-trigger ng-trigger-chatHistory",
+      "vis": true,
+      "w": 888,
+      "h": 842,
+      "len": 200,
+      "head": "Conversation with Gemini\nYou said Reply with exactly PROBE13"
+    }
+  ]
+}

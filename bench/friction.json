@@ -380,6 +380,762 @@
     "resetsReadable": "2026-12-07 23:40 UTC"
   },
   {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.89 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:55:33.514Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "89% used, warning",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:55:33.514Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "approaching_limit, 0.91 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:55:48.648Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "91% used, critical",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:55:48.648Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "approaching_limit, 0.92 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:00.033Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "92% used, critical",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:00.033Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "approaching_limit, 0.93 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:24.363Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "93% used, critical",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:24.363Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "approaching_limit, 0.95 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:41.487Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "95% used, critical",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:56:41.487Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "exceeded_limit, 1.01 used",
+    "resets": 1796686800,
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:59:19.147Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "100% used, critical",
+    "resets": "2026-12-07T23:40:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-07T21:59:19.147Z",
+    "resetsReadable": "2026-12-07 23:40 UTC"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T22:04:48.589Z",
+    "kind": "benchmark interruption",
+    "name": "research",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T22:13:03.186Z",
+    "kind": "benchmark interruption",
+    "name": "brief",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T22:19:47.851Z",
+    "kind": "benchmark interruption",
+    "name": "retention",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T22:54:37.097Z",
+    "kind": "benchmark interruption",
+    "name": "extract",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T23:02:52.464Z",
+    "kind": "benchmark interruption",
+    "name": "json",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T23:11:07.963Z",
+    "kind": "benchmark interruption",
+    "name": "arithmetic",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T23:19:24.860Z",
+    "kind": "benchmark interruption",
+    "name": "schedule",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "claude",
+    "observedAt": "2026-12-07T23:27:41.649Z",
+    "kind": "benchmark interruption",
+    "name": "debug",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.03 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:18.812Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "3% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:18.812Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.04 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:33.842Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "4% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:33.842Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.05 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:46.805Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "5% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:04:46.805Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.06 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:00.031Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "6% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:00.031Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.07 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:15.616Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "8% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:15.616Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.09 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:32.733Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "9% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:32.733Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.17 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:53.937Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.06 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:53.937Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "17% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:05:53.937Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.18 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:06:13.018Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "18% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:06:13.018Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.23 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:18.923Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "23% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:18.923Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.24 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:32.061Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "24% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:32.061Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.25 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:45.382Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "25% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:07:45.382Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.27 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:08:25.001Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "28% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:08:25.001Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.28 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:08:55.590Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "29% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:08:55.590Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.36 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:09:16.687Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "36% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:09:16.687Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.37 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:09:34.064Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "37% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:09:34.064Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.42 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:10:42.444Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.07 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:10:42.444Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "42% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:10:42.444Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.43 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:08.886Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "43% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:08.886Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.44 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:24.034Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "44% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:24.034Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.45 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:48.240Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "45% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:11:48.240Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.46 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:12:18.395Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "46% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:12:18.395Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.54 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:12:39.604Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "54% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:12:39.604Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.6 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:14:03.558Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "60% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T07:14:03.558Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.61 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:03.853Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "61% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:03.853Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.62 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:18.803Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "62% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:18.803Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.63 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:42.803Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "63% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:10:42.803Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.64 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:13.073Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "64% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:13.073Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.72 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:34.173Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "7d",
+    "detail": "within_limit, 0.08 used",
+    "resets": 1797051600,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:34.173Z",
+    "resetsReadable": "2026-12-12 05:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "72% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:34.173Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.73 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:51.431Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "73% used, normal",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:11:51.431Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "usage window",
+    "name": "5h",
+    "detail": "within_limit, 0.78 used",
+    "resets": 1796731200,
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:12:56.933Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
+    "kind": "resolved limit",
+    "name": "session",
+    "detail": "78% used, warning",
+    "resets": "2026-12-08T12:00:00+00:00",
+    "note": "overage_not_provisioned",
+    "platform": "claude",
+    "observedAt": "2026-12-08T08:12:56.933Z",
+    "resetsReadable": "2026-12-08 12:00 UTC"
+  },
+  {
     "kind": "quota wall",
     "name": "batchexecute",
     "detail": "You've used all of your requests for this feature. Your quota will reset soon.\\",
@@ -481,6 +1237,150 @@
     "detail": "2",
     "platform": "perplexity",
     "observedAt": "2026-12-07T19:41:37.645Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "1",
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:33:50.331Z",
+    "resetsReadable": "-"
+  },
+  {
+    "kind": "free queries remaining",
+    "name": "free_queries",
+    "detail": "0",
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:34:02.042Z",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:34:09.354Z",
+    "kind": "benchmark interruption",
+    "name": "retention",
+    "detail": "prompt not sent",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:42:15.004Z",
+    "kind": "benchmark interruption",
+    "name": "docqa",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:50:36.673Z",
+    "kind": "benchmark interruption",
+    "name": "json",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T00:58:47.641Z",
+    "kind": "benchmark interruption",
+    "name": "arithmetic",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:06:57.405Z",
+    "kind": "benchmark interruption",
+    "name": "schedule",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:20:47.149Z",
+    "kind": "benchmark interruption",
+    "name": "summary",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:28:56.891Z",
+    "kind": "benchmark interruption",
+    "name": "research",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:37:06.488Z",
+    "kind": "benchmark interruption",
+    "name": "brief",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:41:56.923Z",
+    "kind": "benchmark interruption",
+    "name": "retention",
+    "detail": "prompt not sent",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T01:50:01.531Z",
+    "kind": "benchmark interruption",
+    "name": "docqa",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T07:22:29.517Z",
+    "kind": "benchmark interruption",
+    "name": "retention",
+    "detail": "prompt not sent",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T07:30:35.934Z",
+    "kind": "benchmark interruption",
+    "name": "docqa",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T07:38:45.840Z",
+    "kind": "benchmark interruption",
+    "name": "extract",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T07:46:58.452Z",
+    "kind": "benchmark interruption",
+    "name": "json",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T08:00:47.252Z",
+    "kind": "benchmark interruption",
+    "name": "schedule",
+    "detail": "fragment capture (3 attempts)",
+    "resetsReadable": "-"
+  },
+  {
+    "platform": "perplexity",
+    "observedAt": "2026-12-08T08:09:02.084Z",
+    "kind": "benchmark interruption",
+    "name": "debug",
+    "detail": "fragment capture (3 attempts)",
     "resetsReadable": "-"
   }
 ]

@@ -1,41 +1,43 @@
 [
   {
     "platform": "chatgpt",
-    "attempts": 40,
+    "attempts": 60,
     "tasks": 10,
-    "completion": 0.775,
-    "repairBurden": 0.125,
+    "completion": 0.7833,
+    "repairBurden": 0.1167,
     "defectRate": 0.1,
-    "accuracy": 0.9894,
-    "reliability": 0.775,
+    "accuracy": 0.9888,
+    "reliability": 0.7833,
     "interrupted": 0,
-    "medianSeconds": 9.96,
-    "totalMinutes": 11.48,
+    "medianSeconds": 9.92,
+    "totalMinutes": 17.1,
     "perTask": {
       "arithmetic": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 7.72,
+        "medianSeconds": 7.83,
         "notes": []
       },
       "brief": {
-        "runs": 4,
+        "runs": 6,
         "passed": 1,
-        "content": 0.9062,
-        "format": 0.9375,
-        "medianSeconds": 18.03,
+        "content": 0.8958,
+        "format": 0.9583,
+        "medianSeconds": 17.63,
         "notes": [
           "contains shipments",
           "contains shipments",
           "120-140 words 154 words",
+          "contains shipments",
+          "contains shipments",
           "contains shipments"
         ]
       },
       "debug": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
         "medianSeconds": 7.99,
@@ -43,53 +45,55 @@
           "hidden tests passed 15/15",
           "hidden tests passed 15/15",
           "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
           "hidden tests passed 15/15"
         ]
       },
       "docqa": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 10.88,
+        "medianSeconds": 10.47,
         "notes": []
       },
       "extract": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 8.27,
+        "medianSeconds": 8.43,
         "notes": []
       },
       "json": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 14.0,
+        "medianSeconds": 14.11,
         "notes": []
       },
       "research": {
-        "runs": 4,
-        "passed": 4,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
         "medianSeconds": 8.83,
         "notes": []
       },
       "retention": {
-        "runs": 4,
-        "passed": 3,
+        "runs": 6,
+        "passed": 5,
         "content": 1.0,
-        "format": 0.75,
-        "medianSeconds": 77.33,
+        "format": 0.8333,
+        "medianSeconds": 75.5,
         "notes": []
       },
       "schedule": {
-        "runs": 4,
-        "passed": 3,
-        "content": 0.9875,
+        "runs": 6,
+        "passed": 5,
+        "content": 0.9917,
         "format": 1.0,
         "medianSeconds": 10.13,
         "notes": [
@@ -97,12 +101,14 @@
         ]
       },
       "summary": {
-        "runs": 4,
+        "runs": 6,
         "passed": 0,
         "content": 1.0,
         "format": 0.0,
-        "medianSeconds": 8.4,
+        "medianSeconds": 8.38,
         "notes": [
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered",
@@ -113,175 +119,195 @@
   },
   {
     "platform": "claude",
-    "attempts": 10,
+    "attempts": 56,
     "tasks": 10,
-    "completion": 1.0,
+    "completion": 0.9643,
     "repairBurden": 0.0,
-    "defectRate": 0.0,
-    "accuracy": 1.0,
-    "reliability": 1.0,
+    "defectRate": 0.0357,
+    "accuracy": 0.9964,
+    "reliability": 0.9667,
     "interrupted": 0,
-    "medianSeconds": 8.81,
-    "totalMinutes": 2.25,
+    "medianSeconds": 8.75,
+    "totalMinutes": 11.56,
     "perTask": {
       "arithmetic": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 6.7,
+        "medianSeconds": 4.82,
         "notes": []
       },
       "brief": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 5,
+        "passed": 5,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 10.91,
+        "medianSeconds": 11.14,
         "notes": []
       },
       "debug": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 8.71,
+        "medianSeconds": 7.0,
         "notes": [
-          "hidden tests passed 15/15"
-        ]
-      },
-      "docqa": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 6.69,
-        "notes": []
-      },
-      "extract": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 8.85,
-        "notes": []
-      },
-      "json": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 8.77,
-        "notes": []
-      },
-      "research": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 14.87,
-        "notes": []
-      },
-      "retention": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 52.0,
-        "notes": []
-      },
-      "schedule": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 6.73,
-        "notes": []
-      },
-      "summary": {
-        "runs": 1,
-        "passed": 1,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 10.88,
-        "notes": []
-      }
-    }
-  },
-  {
-    "platform": "gemini",
-    "attempts": 20,
-    "tasks": 10,
-    "completion": 0.6,
-    "repairBurden": 0.4,
-    "defectRate": 0.0,
-    "accuracy": 1.0,
-    "reliability": 0.6,
-    "interrupted": 0,
-    "medianSeconds": 17.32,
-    "totalMinutes": 7.95,
-    "perTask": {
-      "arithmetic": {
-        "runs": 2,
-        "passed": 0,
-        "content": 1.0,
-        "format": 0.0,
-        "medianSeconds": 11.91,
-        "notes": [
-          "expected 10 numbered lines, got 38",
-          "expected 10 numbered lines, got 37"
-        ]
-      },
-      "brief": {
-        "runs": 2,
-        "passed": 2,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 24.89,
-        "notes": []
-      },
-      "debug": {
-        "runs": 2,
-        "passed": 2,
-        "content": 1.0,
-        "format": 1.0,
-        "medianSeconds": 23.73,
-        "notes": [
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
           "hidden tests passed 15/15",
           "hidden tests passed 15/15"
         ]
       },
       "docqa": {
-        "runs": 2,
-        "passed": 2,
+        "runs": 5,
+        "passed": 5,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 15.24,
+        "medianSeconds": 6.87,
         "notes": []
       },
       "extract": {
-        "runs": 2,
-        "passed": 2,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 14.87,
+        "medianSeconds": 6.96,
         "notes": []
       },
       "json": {
-        "runs": 2,
-        "passed": 2,
+        "runs": 6,
+        "passed": 6,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 15.28,
+        "medianSeconds": 8.83,
         "notes": []
       },
       "research": {
-        "runs": 2,
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 14.85,
+        "notes": []
+      },
+      "retention": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 48.83,
+        "notes": []
+      },
+      "schedule": {
+        "runs": 6,
+        "passed": 6,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 6.76,
+        "notes": []
+      },
+      "summary": {
+        "runs": 6,
+        "passed": 4,
+        "content": 0.9667,
+        "format": 1.0,
+        "medianSeconds": 10.89,
+        "notes": [
+          "missing facts: closed-loop recirculation",
+          "missing facts: closed-loop recirculation, 210 permanent"
+        ]
+      }
+    }
+  },
+  {
+    "platform": "gemini",
+    "attempts": 50,
+    "tasks": 10,
+    "completion": 0.62,
+    "repairBurden": 0.38,
+    "defectRate": 0.0,
+    "accuracy": 1.0,
+    "reliability": 0.62,
+    "interrupted": 0,
+    "medianSeconds": 17.49,
+    "totalMinutes": 19.77,
+    "perTask": {
+      "arithmetic": {
+        "runs": 5,
         "passed": 0,
         "content": 1.0,
         "format": 0.0,
-        "medianSeconds": 19.97,
+        "medianSeconds": 11.19,
         "notes": [
+          "expected 10 numbered lines, got 38",
+          "expected 10 numbered lines, got 37",
+          "expected 10 numbered lines, got 40",
+          "expected 10 numbered lines, got 40",
+          "expected 10 numbered lines, got 39"
+        ]
+      },
+      "brief": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 27.05,
+        "notes": []
+      },
+      "debug": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 21.69,
+        "notes": [
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15"
+        ]
+      },
+      "docqa": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 15.74,
+        "notes": []
+      },
+      "extract": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 14.98,
+        "notes": []
+      },
+      "json": {
+        "runs": 5,
+        "passed": 5,
+        "content": 1.0,
+        "format": 1.0,
+        "medianSeconds": 15.2,
+        "notes": []
+      },
+      "research": {
+        "runs": 5,
+        "passed": 0,
+        "content": 1.0,
+        "format": 0.0,
+        "medianSeconds": 17.7,
+        "notes": [
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
           "did not use the requested numbered format",
           "expected 5 numbered answers, got 0",
           "did not use the requested numbered format",
@@ -289,31 +315,36 @@
         ]
       },
       "retention": {
-        "runs": 2,
-        "passed": 2,
+        "runs": 5,
+        "passed": 5,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 72.59,
+        "medianSeconds": 74.91,
         "notes": []
       },
       "schedule": {
-        "runs": 2,
-        "passed": 0,
+        "runs": 5,
+        "passed": 1,
         "content": 1.0,
-        "format": 0.0,
-        "medianSeconds": 14.97,
+        "format": 0.2,
+        "medianSeconds": 14.67,
         "notes": [
           "expected 4 'TASK: SLOT' lines, got 46",
-          "expected 4 'TASK: SLOT' lines, got 53"
+          "expected 4 'TASK: SLOT' lines, got 53",
+          "expected 4 'TASK: SLOT' lines, got 51",
+          "expected 4 'TASK: SLOT' lines, got 52"
         ]
       },
       "summary": {
-        "runs": 2,
+        "runs": 5,
         "passed": 0,
         "content": 1.0,
         "format": 0.0,
-        "medianSeconds": 24.97,
+        "medianSeconds": 24.75,
         "notes": [
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered"
         ]
@@ -322,86 +353,98 @@
   },
   {
     "platform": "perplexity",
-    "attempts": 8,
+    "attempts": 27,
     "tasks": 8,
-    "completion": 0.75,
-    "repairBurden": 0.125,
-    "defectRate": 0.125,
-    "accuracy": 0.9917,
-    "reliability": 0.75,
+    "completion": 0.7407,
+    "repairBurden": 0.1852,
+    "defectRate": 0.0741,
+    "accuracy": 0.9951,
+    "reliability": 0.7083,
     "interrupted": 0,
-    "medianSeconds": 7.05,
-    "totalMinutes": 1.02,
+    "medianSeconds": 6.88,
+    "totalMinutes": 3.31,
     "perTask": {
       "arithmetic": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 4,
+        "passed": 4,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 5.24,
+        "medianSeconds": 5.0,
         "notes": []
       },
       "brief": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 3,
+        "passed": 2,
         "content": 1.0,
-        "format": 1.0,
+        "format": 0.9167,
         "medianSeconds": 8.77,
-        "notes": []
+        "notes": [
+          "exactly one question mark 0 question marks"
+        ]
       },
       "debug": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 4,
+        "passed": 4,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 8.71,
+        "medianSeconds": 7.75,
         "notes": [
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
+          "hidden tests passed 15/15",
           "hidden tests passed 15/15"
         ]
       },
       "extract": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 4,
+        "passed": 4,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 6.71,
+        "medianSeconds": 6.8,
         "notes": []
       },
       "json": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 3,
+        "passed": 3,
         "content": 1.0,
         "format": 1.0,
         "medianSeconds": 6.73,
         "notes": []
       },
       "research": {
-        "runs": 1,
+        "runs": 3,
         "passed": 0,
         "content": 1.0,
         "format": 0.0,
-        "medianSeconds": 10.72,
+        "medianSeconds": 10.67,
         "notes": [
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
+          "did not use the requested numbered format",
+          "expected 5 numbered answers, got 0",
           "did not use the requested numbered format",
           "expected 5 numbered answers, got 0"
         ]
       },
       "schedule": {
-        "runs": 1,
-        "passed": 1,
+        "runs": 3,
+        "passed": 3,
         "content": 1.0,
         "format": 1.0,
-        "medianSeconds": 7.17,
+        "medianSeconds": 6.77,
         "notes": []
       },
       "summary": {
-        "runs": 1,
+        "runs": 3,
         "passed": 0,
-        "content": 0.9333,
+        "content": 0.9555,
         "format": 0.0,
-        "medianSeconds": 6.94,
+        "medianSeconds": 7.05,
         "notes": [
           "missing facts: closed-loop recirculation",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
+          "missing facts: closed-loop recirculation",
+          "expected 15 numbered lines, got 15 lines of which 0 are numbered",
           "expected 15 numbered lines, got 15 lines of which 0 are numbered"
         ]
       }

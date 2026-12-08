@@ -43,17 +43,27 @@ scorecard prices it differently.
 ## Metric definitions
 
 Let `N` be the number of attempts in the evaluation set, `P` the number that
-passed, and `R` the number that required a repair attempt (an empty or
-truncated capture that was re-requested).
+passed, `R` the number that required a repair attempt (an empty or truncated
+capture that was re-requested), and `H` the number removed as harness
+artifacts (an interrupted capture, a quota wall, a page that never rendered).
+`N - H` is the number of **counted** attempts, and every rate below is
+computed over counted attempts.
 
-- **Accuracy** = `P / N`. The unit is one attempt on one task.
-- **Completion rate** = `(N - H) / N`, where `H` is the number of attempts
-  removed as harness artifacts (an interrupted capture, a quota wall, a page
-  that never rendered). Harness artifacts are excluded from every denominator.
-- **Defect rate** = the share of completed attempts whose content score was
+- **Accuracy** = the mean, over counted attempts, of the share of the task's
+  substance that was correct. One attempt on one task is the unit. It is _not_
+  a fact-level rate and _not_ a percentage of attempts: it is the mean of the
+  per-attempt content score. ChatGPT's 98.9% means 54 of its 60 counted
+  attempts scored a perfect 1.00 on content and six scored fractions of one.
+- **Completion rate** = `P / (N - H)`. Of the attempts that produced a usable
+  answer, the share that passed as-is: content = 1.0 _and_ format = 1.0.
+- **Countable share** = `(N - H) / N`. The share of all attempts that produced
+  a usable answer at all. Harness artifacts are excluded from every other
+  denominator; an attempt that hit a quota wall is never scored as a model
+  failure.
+- **Defect rate** = the share of counted attempts whose content score was
   below 1.0 — the substance was wrong.
-- **Repair burden** = the share of completed attempts whose format score was
-  below 1.0 while the content score was 1.0 — the substance was right and the
+- **Repair burden** = the share of counted attempts whose content score was
+  1.0 while the format score was below 1.0 — the substance was right and the
   output shape was wrong.
 - **Latency** = wall-clock seconds from prompt submission to the final answer
   character in the captured stream.
@@ -82,7 +92,54 @@ pinned by a regression test:
   requires exactly 10 `n: value` lines, so an answer that wraps its result in
   Python code fails format even when the arithmetic is right.
 
-## Running it
+## What the checkers do not check
+
+Stated plainly, because the instrument's limits are part of the result:
+
+- The checkers verify that a required item is **present and not inverted**, that
+  a required shape is **met exactly**, and that the `debug` function **passes
+  15 hidden tests**.
+- They do **not** verify that a model's reasoning is sound.
+- They do **not** dereference the URLs cited in the `research` task. The
+  research checker grades the answer text against a fixed answer key and
+  requires a source to be attached; it does not fetch it.
+- They do **not** score the models behind paid tiers, and they say nothing
+  about serving cost, cost per successful task, or profitability.
+
+This is a benchmark of task execution and output compliance, not a benchmark
+of intelligence.
+
+## Results and attempt reconciliation
+
+| Platform   | Attempts | Counted | Countable | Completion | Repair burden | Defect rate | Accuracy | Median latency |
+| ---------- | -------: | ------: | --------: | ---------: | ------------: | ----------: | -------: | -------------: |
+| ChatGPT    |       60 |      60 |    100.0% |      78.3% |         11.7% |       10.0% |    98.9% |          9.92s |
+| Claude     |       59 |      56 |     94.9% |      96.4% |          0.0% |        3.6% |    99.6% |          8.75s |
+| Gemini     |       50 |      50 |    100.0% |      62.0% |         38.0% |        0.0% |   100.0% |         17.49s |
+| Perplexity |       43 |      27 |     62.8% |      74.1% |         18.5% |        7.4% |    99.5% |          6.88s |
+
+Every attempt is accounted for: **212 attempts, 193 counted, 19 harness
+artifacts** (Claude 3, Perplexity 16). The 19 removals are fragment captures
+after three retries, or prompts that were never sent because the free search
+quota was at zero. They are listed attempt by attempt in
+`bench/ASSET_LEDGER.md` and are excluded from every denominator. Accuracy is
+shown to one decimal so that 99.6% is not rounded into 100%.
+
+## Model identifiers
+
+- **ChatGPT** — `gpt-6`, the default model slug, read from the account's own
+  model-limits response. The extended-thinking ("reason") feature was blocked
+  at zero remaining on 32 of the 60 attempts; it is recorded in the telemetry,
+  not treated as a failure.
+- **Claude** — `claude-sonnet-5-5`, read from the completion stream's
+  `message_start` event.
+- **Gemini** — the web app's "Hydrogen High" mode at thinking level High. The
+  picker offered four Hydrogen models in that mode and the specific variant
+  could not be read, so the mode is reported rather than a guessed version.
+- **Perplexity** — **not captured.** The picker listed options including
+  "GPT-6.2 Sol" and "GPT-6.2 Astra", but neither the DOM nor the page's own
+  storage exposed which model served each answer, so no identifier is
+  claimed.
 
 ```sh
 # score stored runs
@@ -96,6 +153,9 @@ python3 bench/friction.py
 
 # the per-attempt event accounting
 python3 bench/ledger.py
+
+# render the results table used in the article
+python3 bench/table.py
 
 # the checkers themselves
 python3 -m unittest discover -s bench -p 'test_*.py'
@@ -112,6 +172,7 @@ python3 -m unittest discover -s bench -p 'test_*.py'
 | `bench/scorecard.py`       | Asset 2: completion, repair burden, defect rate, latency                                   |
 | `bench/friction.py`        | Asset 3: the Access Friction Ledger                                                        |
 | `bench/ledger.py`          | the per-attempt Attempt Ledger                                                             |
+| `bench/table.py`           | renders the article's results table from `scorecard.json` + `ledger.json`                  |
 | `bench/textfix.py`         | charset repair for Claude's charset-less SSE stream                                        |
 | `bench/driver5.js`         | the browser driver: sends prompts, captures raw model text, harvests entitlement telemetry |
 | `bench/raw/*.jsonl`        | one JSON record per attempt: prompt, raw answer, links, timing, telemetry                  |

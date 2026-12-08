@@ -1,0 +1,125 @@
+{
+  "claude": {
+    "domText": "[{“id”: 1, “name”: “Ana”}]",
+    "clipboard": null,
+    "copyErr": "Error: A browser permission prompt for clipboard access has appeared.\nThe user now controls this task space. Wait for the user to handle the prompt.\nResume only after the user confirms, using takeOver"
+  },
+  "gemini": {
+    "gemErr": null,
+    "res": {
+      "div[id^='model-response']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_d6b8c13be28a8ef7",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ],
+      ".model-response-text": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "",
+          "cls": "model-response-text is-mobile processing-state-vis"
+        }
+      ],
+      "user-query": [
+        {
+          "len": 67,
+          "head": "You said Reply with exactly: PROBE_OK\n\nReply with exactly: P",
+          "id": "",
+          "cls": "ng-star-inserted"
+        }
+      ],
+      "model-response": [
+        {
+          "len": 21,
+          "head": "Gemini said\n\nPROBE_OK",
+          "id": "",
+          "cls": "enable-lr26-response-chrome-updates ng-star-insert"
+        }
+      ],
+      ".markdown": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_d6b8c13be28a8ef7",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ],
+      "div[class*='markdown']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_d6b8c13be28a8ef7",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ],
+      "p": [
+        {
+          "len": 28,
+          "head": "Reply with exactly: PROBE_OK",
+          "id": "",
+          "cls": "query-text-line ng-star-inserted"
+        },
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "",
+          "cls": ""
+        },
+        {
+          "len": 1,
+          "head": "",
+          "id": "",
+          "cls": ""
+        },
+        {
+          "len": 35,
+          "head": "Gemini is AI and can make mistakes.",
+          "id": "",
+          "cls": "gds-body-s ng-star-inserted"
+        }
+      ],
+      "span": [
+        {
+          "len": 12,
+          "head": "HydrogenHigh",
+          "id": "",
+          "cls": "mdc-button__label"
+        },
+        {
+          "len": 12,
+          "head": "HydrogenHigh",
+          "id": "",
+          "cls": "gem-button-content ng-star-inserted"
+        },
+        {
+          "len": 12,
+          "head": "HydrogenHigh",
+          "id": "",
+          "cls": "gds-body-m"
+        },
+        {
+          "len": 8,
+          "head": "Hydrogen",
+          "id": "",
+          "cls": "gds-body-l picker-primary-text ng-star-inserted"
+        },
+        {
+          "len": 4,
+          "head": "High",
+          "id": "",
+          "cls": "gds-body-l picker-secondary-text ng-star-inserted "
+        },
+        {
+          "len": 67,
+          "head": "You said Reply with exactly: PROBE_OK\n\nReply with exactly: P",
+          "id": "",
+          "cls": "user-query-container"
+        }
+      ]
+    },
+    "bodyHead": "HydrogenHigh\nConversation with Gemini\nYou said Reply with exactly: PROBE_OK\n\nReply with exactly: PROBE_OK\n\nGemini said\n\nPROBE_OK\n\nNew\n\n\n\n\nGemini is AI and can make mistakes."
+  }
+}

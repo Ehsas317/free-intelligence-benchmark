@@ -1,0 +1,68 @@
+{
+  "claude": {
+    "dom": {
+      "innerText": "{“k”: “v”}\n\n\npython\n{\"k\": \"v\"}",
+      "paragraphs": [
+        "{“k”: “v”}"
+      ],
+      "code": [
+        "{\"k\": \"v\"}",
+        "{\"k\": \"v\"}"
+      ],
+      "hangSpans": [
+        {
+          "attr": "dq",
+          "text": "“v”}"
+        }
+      ]
+    },
+    "copied": null,
+    "copyErr": "Error: A browser permission prompt for clipboard access has appeared.\nThe user now controls this task space. Wait for the user to handle the prompt.\nResume only after the user confirms, using takeOver"
+  },
+  "gemini": {
+    "gemErr": null,
+    "res": {
+      "div[id^='model-response']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_03ccd12641c1fe1f",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ],
+      ".model-response-text": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "",
+          "cls": "model-response-text is-mobile processing-state-vis"
+        }
+      ],
+      "model-response": [
+        {
+          "len": 21,
+          "head": "Gemini said\n\nPROBE_OK",
+          "id": "",
+          "cls": "enable-lr26-response-chrome-updates ng-star-insert"
+        }
+      ],
+      "div[class*='markdown']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_03ccd12641c1fe1f",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ],
+      ".markdown": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_03ccd12641c1fe1f",
+          "cls": "markdown markdown-main-panel md-content enable-lum"
+        }
+      ]
+    },
+    "bodyHead": "HydrogenHigh\nConversation with Gemini\nYou said Reply with exactly: PROBE_OK\n\nReply with exactly: PROBE_OK\n\nGemini said\n\nPROBE_OK\n\nNew\n\n\n\n\nGemini is AI and can make mistakes."
+  }
+}

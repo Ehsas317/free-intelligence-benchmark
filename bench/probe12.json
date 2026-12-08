@@ -1,0 +1,22 @@
+{
+  "requestId": "38916.1354",
+  "defaultAround": "text_delta\",\"text\":\"ost is â‚¬1,240 and\"}     }",
+  "base64Len": 1586,
+  "magic": [
+    "7a",
+    "f7",
+    "a7",
+    "b6"
+  ],
+  "gunzipError": "Error: incorrect header check",
+  "inflateError": "Error: incorrect header check",
+  "brotliError": "Error: Decompression failed",
+  "inflateRawError": "Error: invalid distance too far back",
+  "results": {
+    "raw": {
+      "bytes": 1586,
+      "around": null,
+      "hasEuro": false
+    }
+  }
+}

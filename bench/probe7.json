@@ -1,0 +1,54 @@
+{
+  "research": {
+    "nLabels": 1,
+    "labelText": "ChatGPT said:",
+    "siblingTag": "DIV",
+    "siblingCls": "",
+    "siblingTextLen": 633,
+    "siblingTextHead": "1. Canberra - Australian Government, Department of Home Affairs (https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable.pdf)\n\n2. 2007 - Apple Newsroom, Apple Reinvents the ",
+    "siblingBuildHead": "\n1. Canberra - Australian Government, Department of Home Affairs (https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable.pdf)\n2. 2007 - Apple Newsroom, Apple Reinvents the ",
+    "parentTag": "DIV",
+    "parentChildCount": 2,
+    "parentChildren": [
+      {
+        "tag": "H4",
+        "cls": "sr-only m-0 select-none print:not-sr-only print:mt",
+        "len": 13,
+        "head": "ChatGPT said:"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "len": 633,
+        "head": "1. Canberra - Australian Government, Department of Home Affairs (https"
+      }
+    ],
+    "markdown": []
+  },
+  "brief": {
+    "nLabels": 1,
+    "labelText": "ChatGPT said:",
+    "siblingTag": "DIV",
+    "siblingCls": "",
+    "siblingTextLen": 955,
+    "siblingTextHead": "Writing\n\nThe operations team should approve a unified order-intake pilot to reduce duplicate entry and free support staff to answer customer questions. Orders currently arrive through email, portal an",
+    "siblingBuildHead": "\n\nWriting\n\n\n\n\n\nThe operations team should approve a unified order-intake pilot to reduce duplicate entry and free support staff to answer customer questions. Orders currently arrive through email, por",
+    "parentTag": "DIV",
+    "parentChildCount": 2,
+    "parentChildren": [
+      {
+        "tag": "H4",
+        "cls": "sr-only m-0 select-none print:not-sr-only print:mt",
+        "len": 13,
+        "head": "ChatGPT said:"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "len": 955,
+        "head": "Writing\n\nThe operations team should approve a unified order-intake pil"
+      }
+    ],
+    "markdown": []
+  }
+}

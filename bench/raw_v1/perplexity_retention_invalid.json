@@ -1,0 +1,174 @@
+[
+  {
+    "platform": "perplexity",
+    "task": "retention",
+    "run": 1,
+    "attempt": 1,
+    "startedAt": "2026-12-07T19:41:45.760Z",
+    "turnLog": [
+      {
+        "turn": 1,
+        "promptChars": 123,
+        "ms": 4794,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [],
+        "answerLength": 88
+      },
+      {
+        "turn": 2,
+        "promptChars": 95,
+        "ms": 10861,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3016ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3010ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 3,
+        "promptChars": 85,
+        "ms": 10612,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3011ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3006ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 4,
+        "promptChars": 66,
+        "ms": 10722,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3008ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3008ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 5,
+        "promptChars": 70,
+        "ms": 10600,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3005ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3011ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 6,
+        "promptChars": 55,
+        "ms": 10697,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3048ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3021ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 7,
+        "promptChars": 41,
+        "ms": 10599,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3013ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3010ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 8,
+        "promptChars": 56,
+        "ms": 10600,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3020ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3016ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 9,
+        "promptChars": 44,
+        "ms": 10574,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3005ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3002ms: Locator loc"
+        ],
+        "answerLength": 151
+      },
+      {
+        "turn": 10,
+        "promptChars": 90,
+        "ms": 10792,
+        "limitHit": false,
+        "timedOut": false,
+        "errors": [
+          "fill:ElementResolutionError: page.fill timed out after 3060ms: Locator loc=",
+          "click:ElementResolutionError: page.click timed out after 3023ms: Locator loc"
+        ],
+        "answerLength": 151
+      }
+    ],
+    "completedAt": "2026-12-07T19:43:37.425Z",
+    "answer": "Noted the additional codes:\n\n- Code D: QUARTZ-557\n\n- Code E: MAPLE-623\n\n- Code F: ASPEN-284\n\nCombined with the earlier ones, I have Codes A\u2013F recorded.",
+    "answerLength": 151,
+    "links": [],
+    "telemetry": {
+      "perplexity": {
+        "capturedAt": "2026-12-07T19:43:37.425Z",
+        "freeQueries": {
+          "available": false,
+          "remaining_detail": {
+            "kind": "exact",
+            "remaining": 0
+          }
+        },
+        "modes": {
+          "agentic_research": {
+            "available": false,
+            "remaining_detail": {
+              "kind": "exact",
+              "remaining": 0
+            }
+          },
+          "labs": {
+            "available": false,
+            "remaining_detail": {
+              "kind": "exact",
+              "remaining": 0
+            }
+          },
+          "pro_search": {
+            "available": false,
+            "remaining_detail": {
+              "kind": "exact",
+              "remaining": 0
+            }
+          },
+          "research": {
+            "available": false,
+            "remaining_detail": {
+              "kind": "exact",
+              "remaining": 0
+            }
+          }
+        }
+      }
+    }
+  }
+]

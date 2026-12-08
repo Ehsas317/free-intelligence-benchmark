@@ -1,0 +1,11 @@
+{
+  "requestId": "38066.1374",
+  "contentType": "text/event-stream",
+  "defaultLen": 2525,
+  "defaultAround": "pe\":\"text_delta\",\"text\":\"The cost is â‚¬1,240\"}  }\n\nevent: c",
+  "base64Len": 1338,
+  "decodedAround": "z������֭jܩz����ޞ�b�",
+  "hasEuroBytes": false,
+  "hasEuroChar": false,
+  "defaultHasEuroChar": false
+}

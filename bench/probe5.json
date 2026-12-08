@@ -1,0 +1,189 @@
+{
+  "chatgpt": {
+    "urls": [
+      {
+        "url": "https://chatgpt.com/backend-api/sentinel/chat-requirements/finalize",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversation/init",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/f/conversation",
+        "status": 200,
+        "mime": "text/event-stream"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/f/conversation/prepare",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations/6b16b9b6-b0d4-83ec-9881-91644a8e9938?num_turns=10&include_has_versions=true",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/bazaar/conversation/6b16b9b6-b0d4-83ec-9881-91644a8e9938/ads",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations?exclude_conversation_origin=tpp&expand=false&hide_snorlax=false&is_archived=false&is_starred=false&limit=20&order=updated&offset=0",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations?conversation_origin=tpp&expand=false&hide_snorlax=false&is_archived=false&is_starred=false&limit=20&order=updated&offset=0",
+        "status": 200,
+        "mime": "application/json"
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://chatgpt.com/backend-api/sentinel/chat-requirements/finalize",
+        "len": 3170,
+        "head": "{\"persona\":\"chatgpt-freeaccount\",\"token\":\"gAAAAABrFrm3RERgS0mttY56tMTuU6nP2Lx0zIxBclADLYCGNoRyxS-3MwougPqwwHXKhXiTmlPmbM5yrng5XSBiXNjMlOrHMZXAMr8Rl426Cf1ocxIidtY9msztPZjt2hQxRkatEUYAf5OQlHZYNjyJDcNtqTf-NXJFsKUAv8xKyuaKYXMhzO6jB8dv8LC3g8El_6x_pbx0wMufgdIhMQrSqwwva9Xx_i9W81GXsET_I-TlniTp77H5I5XWOOFvaODBqzjFxt2kPzaV4Sw9XTCNevPRACjQKmILsdpayGqc-RL-IJcdT1mtppHR1Rik5p8eZilXrde_8zooD0qO5ub_iJzLzPpMtgotja4USGo5oTnpqZrS0Cl9j5BSSp1zXFj5yWW3NF7LPai_B7CgxnqKt94wfy33SiMAPTdFM3pNI9P-2vvicllSAaMBKY1jjxyjJy71o8mnrYziqZrysQ3Q-Dt6C_fWv067Z83RO--cJVQErLvWyMccXdoYQbUdtYyhuzLf0Zl4VZvodz2iBpoioaqxk-XmwZyndttMNZMSh_jzJ-9QctX4HL1cIK3tUmwEu_sNgqeOHeC7cjzSBbdV4pn81Jl7jTbN3h_2M5peJOoytRFPOYWueIr2HBvK-4Dsa7qG38FBEhQJeLkll7q0LJUt269kxis1s5HJDGEC756t_UUKwcNkJ55c3Hu85r88WJ2xL82KHteHty9YXmLCsVyKBykxzIHF8ysP-qG7IngSLctlmg7QrEAwXOu1FWroG64W6jqtR4UjZi1AgitF2jEzgveAQKBY4Ptk5lGmfqBr4i2eqIIQbapZn5cO64Mw1katBjObfx7kQW19-BOnSfqSK2vk7GH1Me-VtxrTW-7RkxlaJEDR7O9fKSzKiwN4eXXkayNrSf4YKkpEjMSTXvyzPYOgfMueVbxJf0zRJ0pv2HmKjtK2uUvyyaJrCHwatj6twiUuORVP8Z8HGBM1CtFPWPMzw2IkGFsTnvz0YyC44deUKyU5xJHzwPp8uLIeXjZwOnByuqROnyIVRiqKPdFGcAWjBDzlFyliPvHwWKuSouFqZaKi5bFgSPPH18QEGQmX_5HOZX9xLFOFHwhAaBqrPuWOwrDZ3ezddsnuC9y6F0fApdrXaVYvKwHtSdekjb"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversation/init",
+        "len": 1566,
+        "head": "{\"type\":\"conversation_detail_metadata\",\"banner_info\":null,\"blocked_features\":[{\"name\":\"reason\",\"resets_after\":\"2026-12-07T14:00:15.548581+00:00\",\"resets_after_text\":\"in 10 minutes\",\"limit\":10.0,\"description\":\"You’ve hit the limit for extending thinking - to get more, try Business for free. Or wait for your limit to reset in 10 minutes.\",\"title\":null,\"block_reason\":null,\"call_to_action\":[\"get_business_trial\"],\"upsell_context_id\":\"thinking\",\"icon_image_url\":null,\"metadata\":null}],\"model_limits\":[{\"model_slug\":\"gpt-6\",\"using_default_model_slug\":\"gpt-6\",\"resets_after\":\"2026-12-07T14:00:14.595205+00:00\",\"description\":null},{\"model_slug\":\"gpt-6-t-mini\",\"using_default_model_slug\":\"gpt-6-t-mini\",\"resets_after\":\"2026-12-07T14:00:15.548036+00:00\",\"description\":null},{\"model_slug\":\"gpt-5-6-t-mini\",\"using_default_model_slug\":\"gpt-5-6-t-mini\",\"resets_after\":\"2026-12-07T14:00:15.548581+00:00\",\"description\":null}],\"limits_progress\":[{\"feature_name\":\"deep_research\",\"remaining\":5,\"reset_after\":\"2027-01-06T13:50:46.590238+00:00\"},{\"feature_name\":\"file_upload\",\"remaining\":3,\"reset_after\":\"2026-12-08T13:50:46.590257+00:00\"},{\"feature_name\":\"paste_text_to_file\",\"remaining\":3,\"reset_after\":\"2026-12-08T1"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/f/conversation",
+        "error": "Error: No data found for resource with given identifier"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/f/conversation/prepare",
+        "len": 386,
+        "head": "{\"status\":\"ok\",\"conduit_token\":\"eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25kdWl0X3V1aWQiOiI5YTRkM2MyNDM5M2Y0MjhlYWFhNzE1NmM3ZGFlODI3MCIsImNvbmR1aXRfbG9jYXRpb24iOiIxMC4xMzEuMTcyLjE2OTo4MzEzIiwiY2x1c3RlciI6InVuaWZpZWQtMTk4IiwiaWF0IjoxNzk2NjUxNDUwLCJleHAiOjE3OTY2NTE1MTAsInR1cm5fdG9waWNfaWQiOm51bGx9.hNDHs_LTwSBm1vl007GiUN1W4jpGbTBnk-CxqEaLD3q7IaF5v_tfV3F9aFtEMMFChAuPvM0J4WQFYkF6bFEk1Q\"}"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations/6b16b9b6-b0d4-83ec-9881-91644a8e9938?num_turns=10&include_has_versions=true",
+        "len": 3845,
+        "head": "{\"title\":\"New chat\",\"create_time\":1796651447.914407,\"update_time\":1796651450.076772,\"moderation_results\":[],\"plugin_ids\":null,\"conversation_id\":\"6b16b9b6-b0d4-83ec-9881-91644a8e9938\",\"conversation_template_id\":null,\"gizmo_id\":null,\"gizmo_type\":null,\"is_archived\":false,\"is_starred\":null,\"safe_urls\":[],\"blocked_urls\":[],\"default_model_slug\":\"auto\",\"atlas_mode_enabled\":null,\"conversation_origin\":null,\"is_read_only\":null,\"voice\":null,\"async_status\":null,\"disabled_tool_ids\":[],\"is_temporary_chat\":false,\"is_do_not_remember\":false,\"memory_scope\":\"global_enabled\",\"context_scopes\":[],\"sugar_item_id\":null,\"sugar_item_visible\":false,\"pinned_time\":null,\"is_study_mode\":false,\"owner\":null,\"sectioned_conversation\":null,\"messages\":[{\"id\":\"a1754c6d-275d-4302-addd-7fabc2b75565\",\"author\":{\"role\":\"user\",\"name\":null,\"metadata\":{}},\"create_time\":1796651446.801,\"update_time\":null,\"content\":{\"content_type\":\"text\",\"parts\":[\"Reply with exactly: PROBE_OK\"]},\"status\":\"finished_successfully\",\"end_turn\":null,\"weight\":1.0,\"metadata\":{\"turn_id\":\"92ed53d3-fc75-5745-b937-e418a268a4b9\",\"request_id\":\"1b33e025-1ace-4440-846a-0cbdc9b79917\",\"message_source\":null,\"turn_exchange_id\":\"20459745-d92e-4489-9db8-58464b34310a\","
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/bazaar/conversation/6b16b9b6-b0d4-83ec-9881-91644a8e9938/ads",
+        "len": 82,
+        "head": "{\"conversation_id\":\"6b16b9b6-b0d4-83ec-9881-91644a8e9938\",\"entries_by_turn_id\":{}}"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations?exclude_conversation_origin=tpp&expand=false&hide_snorlax=false&is_archived=false&is_starred=false&limit=20&order=updated&offset=0",
+        "len": 16862,
+        "head": "{\"items\":[{\"id\":\"6b16b9b6-b0d4-83ec-9881-91644a8e9938\",\"title\":\"Reply PROBE_OK\",\"create_time\":\"2026-12-07T13:50:47.914407Z\",\"update_time\":\"2026-12-07T13:50:50.640301Z\",\"latest_assistant_turn_created_at\":null,\"pinned_time\":null,\"mapping\":null,\"current_node\":null,\"conversation_template_id\":null,\"gizmo_id\":null,\"is_archived\":false,\"is_starred\":null,\"is_temporary_chat\":false,\"is_do_not_remember\":false,\"memory_scope\":\"global_enabled\",\"context_scopes\":null,\"context_scopes_v2\":{\"context_scopes\":[{\"is_siloed\":false,\"scope_namespace\":\"global\",\"sub_scope\":null,\"key\":null,\"key_timestamp\":null,\"key_scoped_access_claim\":null}]},\"workspace_id\":null,\"async_status\":null,\"safe_urls\":[],\"blocked_urls\":[],\"conversation_origin\":null,\"trial_conversation_type\":null,\"snippet\":null,\"summary_metadata\":null,\"sugar_item_id\":null,\"sugar_item_visible\":false},{\"id\":\"6b16ae99-cf54-83ec-97c5-abd0128e5913\",\"title\":\"Write Rain Sentence\",\"create_time\":\"2026-12-07T13:03:22.539036Z\",\"update_time\":\"2026-12-07T13:03:25.253773Z\",\"latest_assistant_turn_created_at\":null,\"pinned_time\":null,\"mapping\":null,\"current_node\":null,\"conversation_template_id\":null,\"gizmo_id\":null,\"is_archived\":false,\"is_starred\":null,\"is_temporary_c"
+      },
+      {
+        "url": "https://chatgpt.com/backend-api/conversations?conversation_origin=tpp&expand=false&hide_snorlax=false&is_archived=false&is_starred=false&limit=20&order=updated&offset=0",
+        "len": 44,
+        "head": "{\"items\":[],\"total\":0,\"limit\":20,\"offset\":0}"
+      }
+    ]
+  },
+  "gemini": {
+    "urls": [
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=mKgD2d&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3369667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=CNgdBe&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=1669667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=ESY5D&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3469667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=PCck7e&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3569667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3669667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3769667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3869667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=aPya6c&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3969667&rt=c",
+        "status": 200,
+        "mime": "application/json"
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=mKgD2d&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3369667&rt=c",
+        "len": 144,
+        "head": ")]}'\n\n108\n[[\"wrb.fr\",\"mKgD2d\",\"[]\",null,null,null,\"generic\"],[\"di\",306],[\"af.httprm\",306,\"-1828289472535328973\",52]]\n25\n[[\"e\",4,null,null,144]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=CNgdBe&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=1669667&rt=c",
+        "len": 1793,
+        "head": ")]}'\n\n1696\n[[\"wrb.fr\",\"CNgdBe\",\"[null,null,[[\\\"notebooks/0bff0bed-f6e0-4742-8333-a74a67c11393\\\",[\\\"Principles of Architectural Acoustics and Reverberation\\\",null,null,null,null,null,null,null,null,null,null,null,[2],null,[\\\"🔊\\\",[1791564617,752913000],9,null,[1791523100,140980000],null,true]],[],false],[\\\"notebooks/3454c81c-1964-4ee6-909e-e28eb8aa2263\\\",[\\\"Thapar Institute LMS Gateway\\\",null,null,null,null,null,null,null,null,null,null,null,[2],null,[\\\"🔑\\\",[1790660555,575667000],1,null,[1790658062,337176000],null,true]],[],false],[\\\"notebooks/92a45617-71b2-4d0b-b88b-17c60b40df4c\\\",[\\\"The Creative Act: A Way of Being\\\",null,null,null,null,null,null,null,null,null,null,null,[2],null,[\\\"🎨\\\",[1780209965,805456000],1,null,[1780207956,898992000],null,true]],[],false],[\\\"notebooks/60eda027-7441-4dd9-b5dd-30ca32c36846\\\",[\\\"PICKER: Transforming YouTube into Pure Learning\\\",null,null,null,null,null,null,null,null,null,null,null,[2],null,[\\\"💡\\\",[1767190707,866890000],1,null,[1764933838,604407000],null,true]],[],false],[\\\"notebooks/1c0dd56d-d205-44ec-bdff-097eb26581b0\\\",[\\\"Reper: Adaptive EdTech System Blueprint and Operations Manual\\\",null,null,null,null,null,null,null,null,null,null,null,"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=ESY5D&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3469667&rt=c",
+        "len": 166,
+        "head": ")]}'\n\n130\n[[\"wrb.fr\",\"ESY5D\",\"[[null,null,null,null,true]]\",null,null,null,\"generic\"],[\"di\",72],[\"af.httprm\",71,\"-597055882886083437\",44]]\n25\n[[\"e\",4,null,null,166]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=PCck7e&source-path=%2Fapp&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3569667&rt=c",
+        "len": 144,
+        "head": ")]}'\n\n108\n[[\"wrb.fr\",\"PCck7e\",\"[]\",null,null,null,\"generic\"],[\"di\",460],[\"af.httprm\",460,\"-2677594986502459146\",43]]\n25\n[[\"e\",4,null,null,144]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3669667&rt=c",
+        "len": 279,
+        "head": ")]}'\n\n243\n[[\"wrb.fr\",\"VxUbXb\",\"[null,null,[[44,null,1,\\\"You've used all of your requests for this feature. Your quota will reset soon.\\\",[1]]],0,null,null,0,false,false]\",null,null,null,\"generic\"],[\"di\",143],[\"af.httprm\",143,\"1913100044195989470\",41]]\n25\n[[\"e\",4,null,null,279]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3769667&rt=c",
+        "len": 279,
+        "head": ")]}'\n\n243\n[[\"wrb.fr\",\"VxUbXb\",\"[null,null,[[44,null,1,\\\"You've used all of your requests for this feature. Your quota will reset soon.\\\",[1]]],0,null,null,0,false,false]\",null,null,null,\"generic\"],[\"di\",170],[\"af.httprm\",169,\"6288039598153794979\",40]]\n25\n[[\"e\",4,null,null,279]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=VxUbXb&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3869667&rt=c",
+        "len": 279,
+        "head": ")]}'\n\n243\n[[\"wrb.fr\",\"VxUbXb\",\"[null,null,[[44,null,1,\\\"You've used all of your requests for this feature. Your quota will reset soon.\\\",[1]]],0,null,null,0,false,false]\",null,null,null,\"generic\"],[\"di\",176],[\"af.httprm\",175,\"3393142607613242573\",50]]\n25\n[[\"e\",4,null,null,279]]\n"
+      },
+      {
+        "url": "https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=aPya6c&source-path=%2Fapp%2F1592840b46120a15&bl=boq_gemini-web-uiserver_20261206.17_p0&f.sid=-3909485539159201039&hl=en-GB&_reqid=3969667&rt=c",
+        "len": 151,
+        "head": ")]}'\n\n115\n[[\"wrb.fr\",\"aPya6c\",\"[false,0,[]]\",null,null,null,\"generic\"],[\"di\",80],[\"af.httprm\",80,\"1829038612337316202\",47]]\n25\n[[\"e\",4,null,null,151]]\n"
+      }
+    ]
+  },
+  "perplexity": {
+    "urls": [
+      {
+        "url": "https://www.perplexity.ai/rest/computer/menu?limit=100&side_chat_available=false&fork_available=true&terminal_available=true&menu_pages_available=true&local_browser_available=false&local_browser_installable=true&version=2.18&source=default",
+        "status": 200,
+        "mime": "application/json"
+      }
+    ],
+    "bodies": [
+      {
+        "url": "https://www.perplexity.ai/rest/computer/menu?limit=100&side_chat_available=false&fork_available=true&terminal_available=true&menu_pages_available=true&local_browser_available=false&local_browser_installable=true&version=2.18&source=default",
+        "len": 7924,
+        "head": "{\"featured_items\":[{\"id\":\"deep-research\",\"title\":\"Deep Research\",\"description\":\"Research deeply across many sources and produce a comprehensive answer.\",\"icon\":\"telescope\",\"is_new\":false,\"hero_image_url\":\"https://frontend-cdn.perplexity.ai/_agi_assets/computer/mode-menu/deep-research-hero-v1.webp\",\"action\":{\"type\":\"skill\",\"skill_id\":\"deep-research\",\"skill_name\":\"deep-research\"}},{\"id\":\"model-council\",\"title\":\"Model Council\",\"description\":\"Compare multiple frontier models and synthesise where they agree or disagree.\",\"icon\":\"gavel\",\"is_new\":false,\"hero_image_url\":\"https://frontend-cdn.perplexity.ai/_agi_assets/computer/mode-menu/model-council-hero-v1.webp\",\"action\":{\"type\":\"skill\",\"skill_id\":\"model-council\",\"skill_name\":\"model-council\"}},{\"id\":\"install-perplexity-extension\",\"title\":\"Control Browser\",\"description\":\"Uses your browser to research and take actions on the web. Install the Perplexity extension to enable it.\",\"icon\":\"click\",\"is_new\":false,\"hero_image_url\":\"https://frontend-cdn.perplexity.ai/_agi_assets/computer/mode-menu/control-browser-hero-v1.webp\",\"action\":{\"type\":\"ui_action\",\"action_id\":\"install_perplexity_extension\"}},{\"id\":\"computer-learn\",\"title\":\"Learn Step by Step"
+      }
+    ]
+  }
+}

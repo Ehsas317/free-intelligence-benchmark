@@ -1,0 +1,167 @@
+{
+  "perplexity": {
+    "rows": [
+      {
+        "url": "https://www.perplexity.ai/api/graphql",
+        "mime": "application/json",
+        "status": 200,
+        "len": 230,
+        "err": null,
+        "body": "{\"data\":{\"viewer\":{\"thread\":{\"id\":\"TH:eyJjIjoiN2FmYTAzNTEtMmZjYi00ZGMxLWE1YTQtYzQ4OWI1ODY1MjU1In0\",\"contextUUID\":\"7afa0351-2fcb-4dc1-a5a4-c489b5865255\",\"artifacts\":{\"edges\":[],\"pageInfo\":{\"endCursor\":null,\"hasNextPage\":false}}}}}}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/homepage-widgets/upsell?location=input&version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 93,
+        "err": null,
+        "body": "{\"upsell_information\":null,\"product_banner_information\":null,\"input_upsell_information\":null}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/rate-limit/status?version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 1500,
+        "err": null,
+        "body": "{\"free_queries\":{\"available\":true,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":8}},\"modes\":{\"agentic_research\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"labs\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"pro_search\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"research\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}}},\"sources\":{\"apple_healthkit\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"asana_mcp_merge\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"bmj\":{\"available\":true,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":3}},\"box\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"cbinsights_mcp_cashmere\":{\"available\":true,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":3}},\"confluence_mcp_merge\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"crunchbase\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"dropbox\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"factset\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"github_mcp_direct\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"google_drive\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"jira_mcp_merge\":{\"available\":false,\"remaining_detail\":{\"kind\":\"exact\",\"remaining\":0}},\"linear_alt\":{\"available\":false,\"remaining_d"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/user/settings?skip_connector_picker_credentials=true&version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 1500,
+        "err": null,
+        "body": "{\"pages_limit\":10,\"upload_limit\":1,\"create_limit\":0,\"article_image_upload_limit\":20,\"max_files_per_user\":500,\"max_files_per_repository\":5,\"connector_limits\":{\"repo_type_limits\":{\"COLLECTION\":{\"max_files\":5,\"max_folders\":5},\"HEALTH\":{\"max_files\":200,\"max_folders\":200}},\"global_file_count\":500,\"max_file_size_mb\":50,\"max_attachment_file_size_mb\":25,\"max_attachment_file_size_mb_by_source\":null,\"daily_attachment_limit\":3,\"weekly_attachment_limit\":null,\"daily_attachment_limit_non_priority_country\":1},\"sources\":{\"source_to_limit\":{\"ahrefs_premium_data\":{\"monthly_limit\":3,\"remaining\":3},\"apollo_premium_data\":{\"monthly_limit\":3,\"remaining\":3},\"bmj\":{\"monthly_limit\":3,\"remaining\":3},\"cbinsights_mcp_cashmere\":{\"monthly_limit\":3,\"remaining\":3},\"deel\":{\"monthly_limit\":9999,\"remaining\":9999},\"ebsco\":{\"monthly_limit\":30,\"remaining\":30},\"gcal\":{\"monthly_limit\":null,\"remaining\":null},\"legalzoom_org\":{\"monthly_limit\":3,\"remaining\":3},\"midpage\":{\"monthly_limit\":null,\"remaining\":null},\"nejm\":{\"monthly_limit\":3,\"remaining\":3},\"openrouter\":{\"monthly_limit\":null,\"remaining\":null},\"outlook\":{\"monthly_limit\":null,\"remaining\":null},\"pitchbook_mcp_cashmere\":{\"monthly_limit\":3,\"remaining\":3},\"rsc\":{\"monthly_limit\":3,\"remaining\":3},\"scholar\":{\"monthly_limit\":null,\"remaining\":null},\"semrush_premium_data\":{\"monthly_limit\":3,\"remaining\":3},\"similarweb_premium_data\":{\"monthly_limit\":3,\"remaining\":3},\"social\":{\"monthly_limit\":null,\"remaining\":null},\"springer_mcp_cashmere\":{\"monthly_limit\":3,\"remaining\":3},\"st"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/visitor/ask-complete",
+        "mime": "application/json",
+        "status": 200,
+        "len": null,
+        "err": "Error: No data found for resource with given identifier",
+        "body": null
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/collections/list_user_collections?limit=30&offset=0&version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 1500,
+        "err": null,
+        "body": "[{\"number\":0,\"has_next_page\":false,\"updated_datetime\":\"2025-10-29T06:45:14.497885\",\"uuid\":\"ffd35814-a458-4188-bfe6-752709bbc02f\",\"url\":\"https://www.perplexity.ai/projects/weekly-ai-_9NYFKRYQYi_5nUnCbvALw\",\"title\":\"weekly ai \",\"description\":\"\",\"instructions\":\"\",\"suggested_queries\":null,\"visual_concepts\":null,\"emoji\":\"\",\"appearance\":null,\"access\":1,\"organization_uuid\":null,\"project_files_write_capability_active\":false,\"user_permission\":4,\"thread_count\":0,\"page_count\":0,\"slug\":\"weekly-ai-_9NYFKRYQYi_5nUnCbvALw\",\"owner_user\":{\"username\":\"ehsas\",\"permission\":4,\"image\":null,\"email\":\"ehsassethi@gmail.com\",\"name\":null,\"id\":\"dd11997d-04c5-497d-89a6-e69fd9300da0\",\"user_id\":9861639},\"contributor_users\":[],\"model_selection\":null,\"template_id\":null,\"file_count\":0,\"focused_web_config\":null,\"max_contributors\":null,\"enable_web_by_default\":true,\"knowledge_enabled\":false,\"knowledge_dream_instructions\":null,\"project_brain_auto_update_enabled\":false,\"project_brain_connectors_enabled\":null,\"project_status_enabled\":null,\"project_status_summary_instruction\":null,\"primers\":null,\"threads\":null,\"is_pinned\":null,\"is_invited\":null,\"can_reorder\":null,\"space_type\":null,\"pending_join_request_status\":null,\"can_request_to_join\":null,\"can_join\":false,\"can_join_as_viewer\":false,\"can_share_threads\":true,\"is_template\":null},{\"number\":1,\"has_next_page\":false,\"updated_datetime\":\"2025-08-15T15:00:29.585665\",\"uuid\":\"22dc8fbe-4c59-4601-bca8-772d6986b1b2\",\"url\":\"https://www.perplexity.ai/projects/bookmarks-ItyPvkxZRgG"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/thread/mark_viewed?version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 50,
+        "err": null,
+        "body": "{\"status\":\"success\",\"notifications_changed\":false}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/automations/has_unread?version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 20,
+        "err": null,
+        "body": "{\"has_unread\":false}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/homepage-widgets/upsell?location=input&version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 93,
+        "err": null,
+        "body": "{\"upsell_information\":null,\"product_banner_information\":null,\"input_upsell_information\":null}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/sse/related-queries/b1b782c6-386f-465d-88e0-0fccbc7a22af",
+        "mime": "text/event-stream",
+        "status": 200,
+        "len": 1032,
+        "err": null,
+        "body": "event: message\r\ndata: {\"related_queries\":[\"PROBE_OK\",\"Continue\",\"Test connection\",\"Acknowledge\",\"Next step\"],\"related_query_items\":[{\"text\":\"PROBE_OK\",\"type\":\"DEFAULT\",\"advertiser\":null,\"ad_content_uuid\":null,\"upsell_type\":null,\"query_params\":null,\"uuid\":null,\"ranking_score\":null,\"display_text\":null},{\"text\":\"Continue\",\"type\":\"DEFAULT\",\"advertiser\":null,\"ad_content_uuid\":null,\"upsell_type\":null,\"query_params\":null,\"uuid\":null,\"ranking_score\":null,\"display_text\":null},{\"text\":\"Test connection\",\"type\":\"DEFAULT\",\"advertiser\":null,\"ad_content_uuid\":null,\"upsell_type\":null,\"query_params\":null,\"uuid\":null,\"ranking_score\":null,\"display_text\":null},{\"text\":\"Acknowledge\",\"type\":\"DEFAULT\",\"advertiser\":null,\"ad_content_uuid\":null,\"upsell_type\":null,\"query_params\":null,\"uuid\":null,\"ranking_score\":null,\"display_text\":null},{\"text\":\"Next step\",\"type\":\"DEFAULT\",\"advertiser\":null,\"ad_content_uuid\":null,\"upsell_type\":null,\"query_params\":null,\"uuid\":null,\"ranking_score\":null,\"display_text\":null}]}\r\n\r\nevent: end_of_stream\r\ndata: {}\r\n\r\n"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/automations/has_unread?version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 20,
+        "err": null,
+        "body": "{\"has_unread\":false}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/homepage-widgets/upsell?location=input&version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 93,
+        "err": null,
+        "body": "{\"upsell_information\":null,\"product_banner_information\":null,\"input_upsell_information\":null}"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/entry/lifecycle/b1b782c6-386f-465d-88e0-0fccbc7a22af?version=2.18&source=default",
+        "mime": "application/json",
+        "status": 200,
+        "len": 4,
+        "err": null,
+        "body": "null"
+      },
+      {
+        "url": "https://www.perplexity.ai/rest/sse/notifications",
+        "mime": "text/event-stream",
+        "status": 200,
+        "len": null,
+        "err": "Error: No data found for resource with given identifier",
+        "body": null
+      }
+    ]
+  },
+  "chatgpt": {
+    "error": "no conversation id"
+  },
+  "gemini": {
+    "sendErr": null,
+    "res": {
+      "div[id^='model-response']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_bcb3dae1f54ec2e8",
+          "cls": "markdown markdown-main-panel md-content "
+        }
+      ],
+      ".model-response-text": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "",
+          "cls": "model-response-text is-mobile processing"
+        }
+      ],
+      "model-response": [
+        {
+          "len": 21,
+          "head": "Gemini said\n\nPROBE_OK",
+          "id": "",
+          "cls": "enable-lr26-response-chrome-updates ng-s"
+        }
+      ],
+      "div[class*='markdown']": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_bcb3dae1f54ec2e8",
+          "cls": "markdown markdown-main-panel md-content "
+        }
+      ],
+      ".markdown": [
+        {
+          "len": 8,
+          "head": "PROBE_OK",
+          "id": "model-response-message-contentr_bcb3dae1f54ec2e8",
+          "cls": "markdown markdown-main-panel md-content "
+        }
+      ]
+    },
+    "bodyHead": "HydrogenHigh\nConversation with Gemini\nYou said Reply with exactly: PROBE_OK\n\nReply with exactly: PROBE_OK\n\nGemini said\n\nPROBE_OK\n\nNew\n\n\n\n\nGemini is AI and can make mistakes."
+  }
+}

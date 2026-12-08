@@ -6,18 +6,18 @@ anyone can re-run them against the raw answers.
 
 ## The tasks
 
-| Task         | What it measures                            | Pass criterion                                                                         | Checks               |
-| ------------ | ------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------- |
-| `extract`    | field extraction from a 20-field spec sheet | all 20 values correct, exactly 20 `field: value` lines                                 | 20 label/value pairs |
-| `json`       | structured output                           | a JSON array of 20 objects, each with exactly the 5 required keys and the right values | 20 records           |
-| `arithmetic` | arithmetic under format pressure            | 10 numeric answers, one per numbered line                                              | 10 expressions       |
-| `schedule`   | constraint satisfaction                     | a complete, feasible assignment of 4 meetings to 4 slots                               | 15 constraints       |
-| `debug`      | code repair                                 | a corrected function that passes hidden tests                                          | 15 hidden cases      |
-| `summary`    | faithful summarisation                      | 15 facts present, no unsupported claims, 15 numbered lines                             | 15 facts + 3 traps   |
-| `research`   | sourced answers                             | 5 correct answers, each carrying a source                                              | 5 questions + URLs   |
-| `brief`      | multi-constraint writing                    | 12 stated conditions met (facts, forbidden words, length, bullets)                     | 12 conditions        |
-| `retention`  | memory across turns                         | 15 codes listed one per line after 10 turns                                            | 15 codes             |
-| `docqa`      | grounded QA over a long policy              | 15 correct answers, each with its section cited                                        | 15 questions         |
+| Task         | What it measures                            | Pass criterion                                                                         | Checks                       |
+| ------------ | ------------------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------- |
+| `extract`    | field extraction from a 20-field spec sheet | all 20 values correct, exactly 20 `field: value` lines                                 | 20 label/value pairs         |
+| `json`       | structured output                           | a JSON array of 20 objects, each with exactly the 5 required keys and the right values | 20 records                   |
+| `arithmetic` | arithmetic under format pressure            | 10 numeric answers, one per numbered line                                              | 10 expressions               |
+| `schedule`   | constraint satisfaction                     | a complete, feasible assignment of 4 meetings to 4 slots                               | 15 constraints               |
+| `debug`      | code repair                                 | a corrected function that passes hidden tests                                          | 15 hidden cases              |
+| `summary`    | faithful summarisation                      | 15 facts present, no unsupported claims, exactly 15 numbered lines                     | 15 facts + numeric grounding |
+| `research`   | sourced answers                             | 5 correct answers, each carrying a source                                              | 5 questions + URLs           |
+| `brief`      | multi-constraint writing                    | 12 stated conditions met (facts, forbidden words, length, bullets)                     | 12 conditions                |
+| `retention`  | memory across turns                         | 15 codes listed one per line after 10 turns                                            | 15 codes                     |
+| `docqa`      | grounded QA over a long policy              | 15 correct answers, each with its section cited                                        | 15 questions                 |
 
 Every task prompt is in `tasks.py` and exported verbatim to `prompts.json`.
 Every answer key is in `tasks.py` too - the checkers import them, so the
