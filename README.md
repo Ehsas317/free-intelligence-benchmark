@@ -42,12 +42,18 @@ scorecard prices it differently.
 
 ## Metric definitions
 
-Let `N` be the number of attempts in the evaluation set, `P` the number that
-passed, `R` the number that required a repair attempt (an empty or truncated
-capture that was re-requested), and `H` the number removed as harness
-artifacts (an interrupted capture, a quota wall, a page that never rendered).
+Let `N` be the number of **cells reached** in the evaluation set, `P` the number
+that passed, and `H` the number removed as harness artifacts (an interrupted
+capture, a fragment capture, a prompt that never reached the platform).
 `N - H` is the number of **counted** attempts, and every rate below is
 computed over counted attempts.
+
+A _cell_ is one task in one run. It is not one prompt: the multi-turn tasks
+send one prompt per turn, and a cell may need up to three capture rounds.
+`bench/reconcile.py` keeps those quantities apart — planned task-runs, cells
+reached, capture rounds, prompts sent, counted, artifacts — because collapsing
+them is what made an earlier version of the article's accounting
+unreconcilable.
 
 - **Accuracy** = the mean, over counted attempts, of the share of the task's
   substance that was correct. One attempt on one task is the unit. It is _not_
@@ -56,10 +62,10 @@ computed over counted attempts.
   attempts scored a perfect 1.00 on content and six scored fractions of one.
 - **Completion rate** = `P / (N - H)`. Of the attempts that produced a usable
   answer, the share that passed as-is: content = 1.0 _and_ format = 1.0.
-- **Countable share** = `(N - H) / N`. The share of all attempts that produced
-  a usable answer at all. Harness artifacts are excluded from every other
-  denominator; an attempt that hit a quota wall is never scored as a model
-  failure.
+- **Countable share** = `(N - H) / N`. The share of all cells reached that
+  produced a usable answer at all. Harness artifacts are excluded from every
+  other denominator; an attempt that hit a quota wall is never scored as a
+  model failure.
 - **Defect rate** = the share of counted attempts whose content score was
   below 1.0 — the substance was wrong.
 - **Repair burden** = the share of counted attempts whose content score was
@@ -111,19 +117,37 @@ of intelligence.
 
 ## Results and attempt reconciliation
 
-| Platform   | Attempts | Counted | Countable | Completion | Repair burden | Defect rate | Accuracy | Median latency |
-| ---------- | -------: | ------: | --------: | ---------: | ------------: | ----------: | -------: | -------------: |
-| ChatGPT    |       60 |      60 |    100.0% |      78.3% |         11.7% |       10.0% |    98.9% |          9.92s |
-| Claude     |       59 |      56 |     94.9% |      96.4% |          0.0% |        3.6% |    99.6% |          8.75s |
-| Gemini     |       50 |      50 |    100.0% |      62.0% |         38.0% |        0.0% |   100.0% |         17.49s |
-| Perplexity |       43 |      27 |     62.8% |      74.1% |         18.5% |        7.4% |    99.5% |          6.88s |
+| Platform   | Cells reached | Counted | Countable | Completion | Repair burden | Defect rate | Accuracy | Median latency |
+| ---------- | ------------: | ------: | --------: | ---------: | ------------: | ----------: | -------: | -------------: |
+| ChatGPT    |            60 |      60 |    100.0% |      78.3% |         11.7% |       10.0% |    98.9% |          9.92s |
+| Claude     |            59 |      56 |     94.9% |      96.4% |          0.0% |        3.6% |    99.6% |          8.75s |
+| Gemini     |            50 |      50 |    100.0% |      62.0% |         38.0% |        0.0% |   100.0% |         17.49s |
+| Perplexity |            43 |      27 |     62.8% |      74.1% |         18.5% |        7.4% |    99.5% |          6.88s |
 
-Every attempt is accounted for: **212 attempts, 193 counted, 19 harness
-artifacts** (Claude 3, Perplexity 16). The 19 removals are fragment captures
-after three retries, or prompts that were never sent because the free search
-quota was at zero. They are listed attempt by attempt in
-`bench/ASSET_LEDGER.md` and are excluded from every denominator. Accuracy is
-shown to one decimal so that 99.6% is not rounded into 100%.
+Every attempt is accounted for. `bench/reconcile.py` generates the full
+reconciliation from the raw captures (`bench/ASSET_RECONCILIATION.md`):
+
+| Platform   | Task-runs planned | Cells reached | Capture rounds | Prompts sent | Counted | Artifacts |
+| ---------- | ----------------: | ------------: | -------------: | -----------: | ------: | --------: |
+| ChatGPT    |                60 |            60 |             60 |          114 |      60 |         0 |
+| Claude     |                60 |            59 |             65 |          104 |      56 |         3 |
+| Gemini     |                50 |            50 |             50 |           95 |      50 |         0 |
+| Perplexity |                50 |            43 |             75 |           47 |      27 |        16 |
+| **Total**  |           **220** |       **212** |        **250** |      **360** | **193** |    **19** |
+
+Eight planned task-runs were never reached (one on Claude, seven on
+Perplexity), so they are absent from every denominator. Of the 19 artifacts,
+16 are fragment captures the harness could not reassemble after up to three
+retries, and 3 are follow-up prompts in a multi-turn task that the composer
+never accepted. None is a model failure, and none is scored as one.
+
+One correction worth making explicit, because the earlier version of this
+table got it wrong: an exhausted entitlement is not a hard block. Perplexity's
+own free-query counter read zero for 18 of its 43 cells, and 27 cells still
+produced countable answers, including 11 completed after the counter first hit
+zero. The three failed follow-up prompts coincide with an exhausted counter,
+but the harness's own error was a refused composer insertion, so causation is
+not established.
 
 ## Model identifiers
 
@@ -154,6 +178,9 @@ python3 bench/friction.py
 # the per-attempt event accounting
 python3 bench/ledger.py
 
+# the attempt reconciliation: planned, reached, rounds, prompts, counted
+python3 bench/reconcile.py
+
 # render the results table used in the article
 python3 bench/table.py
 
@@ -163,22 +190,24 @@ python3 -m unittest discover -s bench -p 'test_*.py'
 
 ## Files
 
-| File                       | What it is                                                                                 |
-| -------------------------- | ------------------------------------------------------------------------------------------ |
-| `bench/tasks.py`           | prompts, documents and answer keys for all 10 tasks                                        |
-| `bench/prompts.json`       | the exact prompt strings sent to every platform                                            |
-| `bench/checkers.py`        | the objective scorers                                                                      |
-| `bench/score.py`           | loads `raw/*.jsonl`, scores each attempt, writes `results.json`                            |
-| `bench/scorecard.py`       | Asset 2: completion, repair burden, defect rate, latency                                   |
-| `bench/friction.py`        | Asset 3: the Access Friction Ledger                                                        |
-| `bench/ledger.py`          | the per-attempt Attempt Ledger                                                             |
-| `bench/table.py`           | renders the article's results table from `scorecard.json` + `ledger.json`                  |
-| `bench/textfix.py`         | charset repair for Claude's charset-less SSE stream                                        |
-| `bench/driver5.js`         | the browser driver: sends prompts, captures raw model text, harvests entitlement telemetry |
-| `bench/raw/*.jsonl`        | one JSON record per attempt: prompt, raw answer, links, timing, telemetry                  |
-| `bench/ASSET_SCORECARD.md` | generated Useful Work Scorecard                                                            |
-| `bench/ASSET_FRICTION.md`  | generated Access Friction Ledger                                                           |
-| `bench/ASSET_LEDGER.md`    | generated Attempt Ledger                                                                   |
+| File                            | What it is                                                                                     |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `bench/tasks.py`                | prompts, documents and answer keys for all 10 tasks                                            |
+| `bench/prompts.json`            | the exact prompt strings sent to every platform                                                |
+| `bench/checkers.py`             | the objective scorers                                                                          |
+| `bench/score.py`                | loads `raw/*.jsonl`, scores each attempt, writes `results.json`                                |
+| `bench/scorecard.py`            | Asset 2: completion, repair burden, defect rate, latency                                       |
+| `bench/friction.py`             | Asset 3: the Access Friction Ledger                                                            |
+| `bench/ledger.py`               | the per-attempt Attempt Ledger                                                                 |
+| `bench/reconcile.py`            | the attempt reconciliation: planned task-runs, cells reached, capture rounds, prompts, counted |
+| `bench/table.py`                | renders the article's results table from `scorecard.json` + `ledger.json`                      |
+| `bench/textfix.py`              | charset repair for Claude's charset-less SSE stream                                            |
+| `bench/driver5.js`              | the browser driver: sends prompts, captures raw model text, harvests entitlement telemetry     |
+| `bench/raw/*.jsonl`             | one JSON record per attempt: prompt, raw answer, links, timing, telemetry                      |
+| `bench/ASSET_SCORECARD.md`      | generated Useful Work Scorecard                                                                |
+| `bench/ASSET_FRICTION.md`       | generated Access Friction Ledger                                                               |
+| `bench/ASSET_LEDGER.md`         | generated Attempt Ledger                                                                       |
+| `bench/ASSET_RECONCILIATION.md` | generated attempt reconciliation                                                               |
 
 ## How answers are captured
 

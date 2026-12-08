@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
-ARTICLE = ROOT / "MEDIUM_ARTICLE_V12.md"
+ARTICLE = ROOT / "MEDIUM_ARTICLE_V14.md"
 
 LABEL = {
     "chatgpt": "ChatGPT",
@@ -25,7 +25,7 @@ LABEL = {
 def render(cards: list[dict], rows: list[dict]) -> str:
     out = []
     out.append(
-        "| Platform | Attempts | Counted | Countable | Completion | Repair burden "
+        "| Platform | Cells reached | Counted | Countable | Completion | Repair burden "
         "| Defect rate | Accuracy | Median latency |"
     )
     out.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|")
@@ -43,19 +43,23 @@ def render(cards: list[dict], rows: list[dict]) -> str:
         )
     out.append("")
     out.append(
-        "*Attempts* is every prompt sent, including the ones the platform "
-        "refused or the harness failed to capture. *Counted* is the "
-        "denominator after harness artifacts are removed; *Countable* is "
-        "Counted / Attempts. *Completion* is the share of counted attempts "
-        "that passed as-is (content = 1.00 and format = 1.00). *Accuracy* "
-        "is the mean per-attempt content score over counted attempts, shown "
-        "to one decimal so that 99.6% is not rounded into 100%."
+        "*Cells reached* is one ledger event per task per run - not one per "
+        "prompt sent: when a capture failed, the event records the final "
+        "attempt and its attempt number. *Counted* is the denominator after "
+        "harness artifacts are removed; *Countable* is Counted / Cells "
+        "reached. *Completion* is the share of counted attempts that passed "
+        "as-is (content = 1.00 and format = 1.00). *Accuracy* is the mean "
+        "per-attempt content score over counted attempts, shown to one decimal "
+        "so that 99.6% is not rounded into 100%."
     )
     return "\n".join(out)
 
 
 def main(argv: list[str]) -> None:
     article = Path(argv[0]) if argv else ARTICLE
+    if not article.exists():
+        print(f"article not found: {article} (pass the path to splice into)")
+        return
     cards = json.loads((HERE / "scorecard.json").read_text())
     rows = json.loads((HERE / "ledger.json").read_text())
     table = render(cards, rows)

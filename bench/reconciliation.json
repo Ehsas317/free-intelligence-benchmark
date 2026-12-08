@@ -1,0 +1,63 @@
+[
+  {
+    "platform": "chatgpt",
+    "plannedTaskRuns": 60,
+    "cellsReached": 60,
+    "captureRows": 61,
+    "supersededRows": 1,
+    "counted": 60,
+    "artifacts": 0,
+    "artifactReasons": {},
+    "promptRounds": 60,
+    "promptsSent": 114,
+    "promptsAnswered": 114,
+    "entitlementExhausted": 0
+  },
+  {
+    "platform": "claude",
+    "plannedTaskRuns": 60,
+    "cellsReached": 59,
+    "captureRows": 64,
+    "supersededRows": 5,
+    "counted": 56,
+    "artifacts": 3,
+    "artifactReasons": {
+      "fragment capture": 3
+    },
+    "promptRounds": 65,
+    "promptsSent": 104,
+    "promptsAnswered": 101,
+    "entitlementExhausted": 0
+  },
+  {
+    "platform": "gemini",
+    "plannedTaskRuns": 50,
+    "cellsReached": 50,
+    "captureRows": 50,
+    "supersededRows": 0,
+    "counted": 50,
+    "artifacts": 0,
+    "artifactReasons": {},
+    "promptRounds": 50,
+    "promptsSent": 95,
+    "promptsAnswered": 95,
+    "entitlementExhausted": 0
+  },
+  {
+    "platform": "perplexity",
+    "plannedTaskRuns": 50,
+    "cellsReached": 43,
+    "captureRows": 43,
+    "supersededRows": 0,
+    "counted": 27,
+    "artifacts": 16,
+    "artifactReasons": {
+      "follow-up prompt not delivered": 3,
+      "fragment capture": 13
+    },
+    "promptRounds": 75,
+    "promptsSent": 47,
+    "promptsAnswered": 31,
+    "entitlementExhausted": 18
+  }
+]
